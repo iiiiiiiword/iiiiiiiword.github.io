@@ -139,6 +139,24 @@ Publications
 
 <div id="full-publications" class="publication-view" data-publication-view="list" hidden>
   <ul class="full-publication-list">
+      <li>
+      <span class="pub-list-badge">AAAI 2027</span>
+      <span class="pub-list-title">DCGS: Diffusion-Prior-Guided Controllable Style Transfer for 3D Gaussian Splatting</span><br>
+      <span class="pub-list-authors">
+        <a href="https://iiiiiiiword.github.io/" target="_blank">
+          <strong>Boyu He</strong>
+        </a>,
+        <a href="https://yunfan1202.github.io/" target="_blank">
+          <strong>Yunfan Ye</strong>
+        </a>,
+        <strong>Xichen Tan</strong>,
+        <strong>Zhiping Cai</strong>.
+      </span>
+      <span class="pub-list-links">
+      <a href="https://arxiv.org/abs/2612.12538">[arXiv]</a>
+      <a href="https://github.com/iiiiiiiword/DCGS">[code]</a>
+      </span>
+    </li>
     <li>
       <span class="pub-list-badge">CVPR 2026</span>
       <span class="pub-list-title">StyleGallery: Training-free and Semantic-aware Personalized Style Transfer from Arbitrary Image References</span><br>
@@ -157,21 +175,16 @@ Publications
       <span class="pub-list-links"><a href="https://arxiv.org/html/2603.10354v2">[arXiv]</a><a href="https://github.com/iiiiiiiword/StyleGallery">[code]</a></span>
     </li>
     <li>
-      <span class="pub-list-badge">AAAI 2027</span>
-      <span class="pub-list-title">DCGS: Diffusion-Prior-Guided Controllable Style Transfer for 3D Gaussian Splatting</span><br>
+      <span class="pub-list-badge">ICIC 2026</span>
+      <span class="pub-list-title">Paint-Any-Region: Precise and Training-Free Local Style Transfer Via Diffusion Models</span><br>
       <span class="pub-list-authors">
+        <strong>Nianci Zhang</strong>,
         <a href="https://iiiiiiiword.github.io/" target="_blank">
           <strong>Boyu He</strong>
         </a>,
-        <a href="https://yunfan1202.github.io/" target="_blank">
-          <strong>Yunfan Ye</strong>
-        </a>,
-        <strong>Xichen Tan</strong>,
-        <strong>Zhiping Cai</strong>.
       </span>
       <span class="pub-list-links">
-      <a href="https://arxiv.org/abs/2612.12538">[arXiv]</a>
-      <a href="https://github.com/iiiiiiiword/DCGS">[code]</a>
+      <a href="https://link.springer.com/chapter/10.1007/978-981-92-3400-4_49">[Paper]</a>
       </span>
     </li>
   </ul>

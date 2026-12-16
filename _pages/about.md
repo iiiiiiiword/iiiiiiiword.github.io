@@ -82,7 +82,7 @@ Publications
       <img src="images/stylegallery.png" alt="StyleGallery" style="width: 320px; height: 180px; object-fit: contain; display: block; margin: 0 auto;"> 
     </div> 
     <div>
-      <strong>StyleGallery: Training-free and Semantic-aware Personalized Style Transfer from Arbitrary Image References</strong><br>
+      <strong>StyleGallery: Training-free and Semantic-aware Personalized Style Transfer from Arbitrary Image References</strong> (<strong style="color:red">CCF-A</strong>)<br>
       <i style="font-size: 13px;">
         <a href="https://iiiiiiiword.github.io/" target="_blank">
           <strong>Boyu He</strong>
@@ -114,7 +114,7 @@ Publications
            style="width: 320px; height: 180px; object-fit: contain;">
     </div>
     <div>
-      <strong>DCGS: Diffusion-Prior-Guided Controllable Style Transfer for 3D Gaussian Splatting</strong><br>
+      <strong>DCGS: Diffusion-Prior-Guided Controllable Style Transfer for 3D Gaussian Splatting</strong> (<strong style="color:red">CCF-A</strong>)<br>
       <i style="font-size: 13px;">
         <a href="https://iiiiiiiword.github.io/" target="_blank">
           <strong>Boyu He</strong>

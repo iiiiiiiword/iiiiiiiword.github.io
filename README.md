@@ -18,11 +18,11 @@ I am open to research collaborations and related opportunities.
 
 ## Experience
 
-- **Huawei Nanjing Research Institute** - HiSilicon Semiconductor Business Department, Intern, 2026.06 - Present
-- **National University of Defense Technology** - Master's Degree Candidate in Computer Science, 2024.09 - Present
+- **Huawei Nanjing Research Institute** - HiSilicon Semiconductor Business Department, Intern, 2026.06 - 2026.09
+- **National University of Defense Technology** - Master's Degree Candidate in Computer Science, 2024.09 - 2026.12
 - **Ocean University of China** - Bachelor's Degree in Information Science and Engineering, 2020.09 - 2024.06
 
-## Featured Publication
+<!-- ## Featured Publication
 
 ### StyleGallery: Training-free and Semantic-aware Personalized Style Transfer from Arbitrary Image References
 
@@ -33,7 +33,7 @@ Accepted by **CVPR 2026**.
 StyleGallery is a training-free and semantic-aware framework for personalized style transfer from arbitrary image references. It adaptively clusters and matches semantic regions without extra masks, enabling fine-grained and interpretable stylization while preserving global content structure and supporting multiple style references.
 
 - [Paper](https://arxiv.org/abs/2603.10354)
-- [Code](https://github.com/iiiiiiiword/StyleGallery)
+- [Code](https://github.com/iiiiiiiword/StyleGallery) -->
 
 ## Website Contents
 
@@ -43,8 +43,8 @@ The homepage currently includes:
 - Latest news
 - Research and internship experience
 - Publications
-- Curriculum vitae
-- Academic and social links
+<!-- - Curriculum vitae
+- Academic and social links -->
 
 The main content is maintained in the following files:
 
@@ -54,7 +54,7 @@ _pages/about.md           Homepage content
 _data/navigation.yml      Navigation menu
 assets/css/home.css       Homepage styles
 images/                   Profile photo, logos, and publication images
-CV_HBY.pdf                Curriculum vitae
+<!-- CV_HBY.pdf                Curriculum vitae -->
 ```
 
 ## Local Development

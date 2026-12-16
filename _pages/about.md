@@ -73,8 +73,6 @@ Publications
 <button class="pub-button active" onclick="filterPublications(event, 'all')">Core Publications</button>
 <button class="pub-button" onclick="filterPublications(event, 'list')">Full Publications List</button>
 
-(* equal contribution · &dagger; corresponding author · &Dagger; project leader)
-
 <div id="core-publications" class="publication-view" data-publication-view="core">
 
 
@@ -87,15 +85,15 @@ Publications
       <strong>StyleGallery: Training-free and Semantic-aware Personalized Style Transfer from Arbitrary Image References</strong><br>
       <i style="font-size: 13px;">
         <a href="https://iiiiiiiword.github.io/" target="_blank">
-          <strong>Boyu He*</strong>
+          <strong>Boyu He</strong>
         </a>,
         <a href="https://yunfan1202.github.io/" target="_blank">
-          <strong>Yunfan Ye*</strong>
+          <strong>Yunfan Ye</strong>
         </a>,
         <strong>Chang Liu</strong>,
         <strong>Weishang Wu</strong>,
-        <strong>Fang Liu&dagger;</strong>,
-        <strong>Zhiping Cai&dagger;</strong>.
+        <strong>Fang Liu</strong>,
+        <strong>Zhiping Cai</strong>.
       </i><br> 
       We introduce StyleGallery, a training-free and semantic-aware framework for personalized style transfer from arbitrary image references. By adaptively clustering and matching semantic regions without extra masks, it enables fine-grained, interpretable stylization while preserving global content structure and supporting flexible customization with multiple style references.
       <br> 
@@ -107,6 +105,30 @@ Publications
   </div> 
 </div>
 
+<div class="publication-card" data-category="all">
+  <div style="display: flex; align-items: center;">
+    <div class="pub-media-rotator" data-interval="4000"
+         style="width: 320px; height: 180px; margin-right: 20px;
+                border-radius: 8px; overflow: hidden; flex: 0 0 auto;">
+      <img src="images/dcgs.png" alt="DCGS"
+           style="width: 320px; height: 180px; object-fit: contain;">
+    </div>
+    <div>
+      <strong>DCGS: Diffusion-Prior-Guided Controllable Style Transfer for 3D Gaussian Splatting</strong><br>
+      <i style="font-size: 13px;">
+        <strong>Boyu He</strong>,
+        <strong>Yunfan Ye</strong>,
+        <strong>Xichen Tan</strong>,
+        <strong>Zhiping Cai</strong>.
+      </i><br>
+      We introduce DCGS, a diffusion-prior-guided framework for controllable style transfer in 3D Gaussian Splatting. By integrating geometry-aware refinement, primitive-level semantic anchoring, and context-aware style matching, it enables flexible global and local stylization while preserving scene geometry and reducing semantic mismatches and style leakage.
+      <br>
+      <b><i style="color:#83a1c7;">AAAI 2027 &nbsp;</i></b>
+      <a href="https://arxiv.org/abs/2612.12538"><em>[arXiv]</em></a>
+      <a href="https://github.com/iiiiiiiword/DCGS"><em>[code]</em></a>
+    </div>
+  </div>
+</div>
 
 </div>
 
@@ -121,15 +143,32 @@ Publications
           <strong>Boyu He</strong>
         </a>,
         <a href="https://yunfan1202.github.io/" target="_blank">
-          <strong>Yunfan Ye*</strong>
+          <strong>Yunfan Ye</strong>
         </a>,
         <strong>Chang Liu</strong>,
         <strong>Weishang Wu</strong>,
-        <strong>Fang Liu&dagger;</strong>,
-        <strong>Zhiping Cai&dagger;</strong>.
+        <strong>Fang Liu</strong>,
+        <strong>Zhiping Cai</strong>.
       </span>
-      <span class="pub-list-note">Poster.</span>
       <span class="pub-list-links"><a href="https://arxiv.org/html/2603.10354v2">[arXiv]</a><a href="https://github.com/iiiiiiiword/StyleGallery">[code]</a></span>
+    </li>
+    <li>
+      <span class="pub-list-badge">AAAI 2027</span>
+      <span class="pub-list-title">DCGS: Diffusion-Prior-Guided Controllable Style Transfer for 3D Gaussian Splatting</span><br>
+      <span class="pub-list-authors">
+        <a href="https://iiiiiiiword.github.io/" target="_blank">
+          <strong>Boyu He</strong>
+        </a>,
+        <a href="https://yunfan1202.github.io/" target="_blank">
+          <strong>Yunfan Ye</strong>
+        </a>,
+        <strong>Xichen Tan</strong>,
+        <strong>Zhiping Cai</strong>.
+      </span>
+      <span class="pub-list-links">
+      <a href="https://arxiv.org/abs/2612.12538">[arXiv]</a>
+      <a href="https://github.com/iiiiiiiword/DCGS">[code]</a>
+      </span>
     </li>
   </ul>
 </div>

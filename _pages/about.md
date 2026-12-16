@@ -116,8 +116,12 @@ Publications
     <div>
       <strong>DCGS: Diffusion-Prior-Guided Controllable Style Transfer for 3D Gaussian Splatting</strong><br>
       <i style="font-size: 13px;">
-        <strong>Boyu He</strong>,
-        <strong>Yunfan Ye</strong>,
+        <a href="https://iiiiiiiword.github.io/" target="_blank">
+          <strong>Boyu He</strong>
+        </a>,
+        <a href="https://yunfan1202.github.io/" target="_blank">
+          <strong>Yunfan Ye</strong>
+        </a>,
         <strong>Xichen Tan</strong>,
         <strong>Zhiping Cai</strong>.
       </i><br>
